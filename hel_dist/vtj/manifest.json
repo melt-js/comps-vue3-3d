@@ -1,0 +1,24 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-3d",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue33d",
+  "assetsLibrary": "MeltCompsVue33dMaterial",
+  "components": [
+    "OrbitalSphereBackground",
+    "StructureFlowCollection",
+    "WarpFieldBackground",
+    "EmeraldHorizonBackground",
+    "DotMatrixBackground",
+    "LiquidFormBackground",
+    "LaserCollection",
+    "GlobeCollection",
+    "RibbonFieldBackground",
+    "StreamConvergenceBackground",
+    "BellFieldBackground",
+    "CrtBackground"
+  ],
+  "material": "25b3d23d87ac99a7/material.js",
+  "hel": "25b3d23d87ac99a7/hel.js",
+  "umd": "25b3d23d87ac99a7/umd.js"
+}
